@@ -1,0 +1,15 @@
+diff --git a/07_FINAL.py b/07_FINAL.py
+index 7441883..4aaf006 100644
+--- a/07_FINAL.py
++++ b/07_FINAL.py
+@@ -583,8 +583,8 @@ def add_lights_and_camera(m, animate=False):
+     target2=Vector((0,0,2.0))
+     cam2.rotation_euler=(target2-cam2.location).to_track_quat('-Z','Y').to_euler()
+     cam2_data.lens=29
+-    for name,loc,target,lens in [('Камера | игроки',(-12,-5,3.0),(-16,5,1.8),35),('Камера | кресла',(8,-40,5),(2,-37,2),40),('Камера | вход',(79, -8,12),(74,0,9),28)]:
+-        d=bpy.data.cameras.new(name); o=bpy.data.objects.new(name,d); bpy.context.collection.objects.link(o); o.location=loc; o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler(); d.lens=lens
++    for name,loc,detail_target,lens in [('Камера | игроки',(-12,-5,3.0),(-16,5,1.8),35),('Камера | кресла',(8,-40,5),(2,-37,2),40),('Камера | вход',(79, -8,12),(74,0,9),28)]:
++        d=bpy.data.cameras.new(name); o=bpy.data.objects.new(name,d); bpy.context.collection.objects.link(o); o.location=loc; o.rotation_euler=(Vector(detail_target)-o.location).to_track_quat('-Z','Y').to_euler(); d.lens=lens
+     if animate:
+         scene=bpy.context.scene
+         scene.frame_start=1
