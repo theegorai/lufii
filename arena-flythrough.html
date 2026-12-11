@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARENA V6 · Пролёт камеры</title>
+<style>
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #10141a; color: #eef4f7; }
+body { margin: 0 auto; max-width: 62rem; padding: 2rem clamp(1rem, 5vw, 3rem); }
+h1 { margin: 0 0 .4rem; font-size: clamp(2rem, 6vw, 4rem); line-height: 1.12; }
+p { color: #b7c8d0; line-height: 1.5; }
+video { display: block; width: 100%; aspect-ratio: 16/9; border-radius: .7rem; background: #181f27; }
+nav { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1.2rem 0 2rem; }
+a { color: #cceee4; text-decoration: none; padding: .6rem .8rem; border: 1px solid #536773; border-radius: .4rem; }
+a:hover { background: #344c53; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,25rem),1fr)); gap: .9rem; }
+figure { margin: 0; overflow: hidden; border-radius: .45rem; background: #191f26; }
+figure img { width: 100%; aspect-ratio: 16/9; display: block; }
+figcaption { padding: .65rem .8rem; }
+</style>
+</head>
+<body>
+<h1>ARENA V6</h1>
+<p>Пролёт камеры от верхнего яруса к центральной сцене</p>
+<video controls muted playsinline preload="metadata" poster="Arena_Poster.png" aria-label="Пролёт над ареной">
+<source src="Arena_Flythrough.mp4" type="video/mp4">
+</video>
+<nav aria-label="Материалы проекта">
+<a href="Arena_Flythrough.mp4" download>Скачать MP4</a>
+<a href="Arena_Laboratory_Report.docx" download>Отчёт DOCX</a>
+<a href="ARENA_V6_FLYTHROUGH.blend" download>Сцена Blender</a>
+<a href="ARENA_V6_FLYTHROUGH.zip" download>Весь комплект ZIP</a>
+</nav>
+<h2>Четырёхсторонний медиакуб</h2>
+<div class="gallery">
+<figure><img src="Media_Cube_Front.png" alt="Две передние грани и тросовый подвес медиакуба"><figcaption>Передняя и боковая грани</figcaption></figure>
+<figure><img src="Media_Cube_Rear.png" alt="Задняя и боковая грани над ареной"><figcaption>Задняя и боковая грани</figcaption></figure>
+</div>
+</body></html>
