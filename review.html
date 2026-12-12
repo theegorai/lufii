@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Отзыв</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="history.html">История</a><a href="impact.html">Влияние</a><a href="git.html">Арена</a><a href="review.html" aria-current="page">Отзыв</a></nav></div></header>
+    <main class="review">
+        <section>
+            <h1>Отзыв о сайте</h1>
+            <p class="greet" id="greeting" hidden></p>
+            <h3> Контактная информация</h3>
+            <form id="reviewForm" class="feedback">
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name" required placeholder="Введите ваше имя">
+                <label for="email">Почта:</label>
+                <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                <label for="review">Отзыв</label>
+                <textarea id="review" name="review" rows="5" required placeholder="Напишите свой отзыв"></textarea>
+                <button type="submit">Сохранить отзыв</button>
+            </form>
+            <div id="success" class="ok" hidden>Спасибо! Отзыв сохранён в этом браузере.</div>
+        </section>
+    </main>
+    <footer>
+        <button type="button" id="timeBtn">Узнать текущее время</button>
+        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
+        <p> 2026 Сайт об истории киберспорта в России.</p>
+    </footer>
+</body>
+</html>

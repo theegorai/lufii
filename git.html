@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Проект арены ARENA V6</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="history.html">История</a><a href="impact.html">Влияние</a><a href="git.html" aria-current="page">Арена</a><a href="review.html">Отзыв</a></nav></div></header>
+    <main class="git">
+        <section>
+            <h1>Арена The International</h1>
+            <p>Практическая часть курсовой — 3D-арена для главного турнира по Dota 2, созданная в Blender. Исходники и история изменений хранятся в Git.</p>
+            <video controls playsinline preload="metadata" poster="Arena_Poster.png" src="Arena_Flythrough.mp4" aria-label="Пролёт камеры над ареной"></video>
+        <div class="sound"><h2>Аудиозапись</h2><audio controls preload="metadata" src="media/arena.mp3" aria-label="Аудиозапись проекта"></audio></div></section>
+        <section>
+            <h3> Репозиторий</h3>
+            <div class="cards"><div class="card" id="repoCard">Загрузка данных GitHub…</div></div>
+            <p><a id="repoLink" href="https://github.com/theegorai/lufii" target="_blank" rel="noopener">Открыть на GitHub</a></p>
+            <h3> Последние коммиты</h3>
+            <ul class="commits" id="commits"><li>Загрузка…</li></ul>
+        </section>
+    </main>
+    <footer>
+        <button type="button" id="timeBtn">Узнать текущее время</button>
+        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
+        <p> 2026 Сайт об истории киберспорта в России.</p>
+    </footer>
+</body>
+</html>

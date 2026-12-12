@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>История</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="history.html" aria-current="page">История</a><a href="impact.html">Влияние</a><a href="git.html">Арена</a><a href="review.html">Отзыв</a></nav></div></header>
+    <main class="history">
+        <section>
+            <h1>Хронология киберспорта</h1>
+            <h3> Хронология российского киберспорта</h3>
+            <input class="search" id="filter" type="search" aria-label="Поиск по заголовку" placeholder="Фильтр статей по заголовку…">
+            <div id="articles" class="cards"></div>
+        </section>
+    </main>
+    <footer>
+        <button type="button" id="timeBtn">Узнать текущее время</button>
+        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
+        <p> 2026 Сайт об истории киберспорта в России.</p>
+    </footer>
+</body>
+</html>
