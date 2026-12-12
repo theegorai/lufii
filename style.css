@@ -20,3 +20,22 @@ input,textarea{font:inherit;border:1px solid #536159;background:#101413;color:va
 footer{padding:20px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.87rem}footer button{background:transparent;color:var(--muted);border:1px solid var(--line);margin:0 .4rem .5rem 0}footer p{margin:.5rem 0}
 :focus-visible{outline:2px solid var(--lime);outline-offset:3px}[hidden]{display:none!important}
 @media(max-width:750px){.hero{grid-template-columns:1fr;gap:1.75rem}.bar{align-items:flex-start;flex-direction:column;gap:.65rem;padding:1rem 0}nav{flex-wrap:wrap;gap:.1rem}nav a{padding:.32rem .55rem}.intro h1{max-width:15ch}figure img{height:auto}.cards{grid-template-columns:1fr}}
+
+/* Равные колонки сохраняют место для последнего раздела. */
+.index .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.bar nav { display: grid; grid-template-columns: repeat(5, auto); align-items: center; }
+.bar nav a { white-space: nowrap; text-align: center; }
+.byline { margin-top: 1rem; color: var(--muted); }
+.byline strong { color: var(--ink); }
+.photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.photo-grid img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-grid figcaption { position: static; padding: .7rem 0; }
+.photo-grid small { display: block; margin-top: .2rem; color: var(--muted); }
+.photo-grid a { display: inline; padding: 0; background: none; color: inherit; text-decoration: underline; }
+.booth-shot { display: block; width: 100%; height: auto; border-radius: 12px; }
+@media (max-width: 1000px) { .index .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .index .cards, .photo-grid { grid-template-columns: 1fr; }
+  .bar nav { width: 100%; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
+  .bar nav a { padding: .5rem 0; font-size: clamp(.74rem, 3.2vw, .9rem); }
+}
