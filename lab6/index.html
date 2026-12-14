@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Лабораторная работа № 6</title>
   <script src="main.js" defer></script>
+  <script src="player.js" defer></script>
 </head>
 <body>
   <header>
     <h1>Лабораторная работа № 6</h1>
     <nav>
       <a href="index.html">Главная</a> |
-      <a href="articles.html">Статьи</a> |
-      <a href="questions.html">Контрольные вопросы</a>
+      <a href="articles.html">Статьи</a>
     </nav>
   </header>
   <main>
@@ -35,26 +35,26 @@
 
     <section>
       <h2>Видео «Что такое DOM?»</h2>
-      <video src="dom.mp4" width="300" controls playsinline preload="auto" aria-label="Что такое DOM?"></video>
+      <video data-file="dom.mp4" width="300" controls playsinline preload="auto" aria-label="Что такое DOM?"></video>
       <div>
-        <button value="play">Запустить</button>
-        <button value="pause">Пауза</button>
-        <button value="-15">Назад на 15 с</button>
-        <button value="15">Вперёд на 15 с</button>
+        <button type="button" disabled value="play">Запустить</button>
+        <button type="button" disabled value="pause">Пауза</button>
+        <button type="button" disabled value="-15">Назад на 15 с</button>
+        <button type="button" disabled value="15">Вперёд на 15 с</button>
       </div>
-      <p role="status"></p>
+      <p role="status">Загрузка записи…</p>
     </section>
 
     <section>
       <h2>Аудио «Этюд»</h2>
-      <audio src="music.mp3" controls preload="auto" aria-label="Этюд"></audio>
+      <audio data-file="music.mp3" controls preload="auto" aria-label="Этюд"></audio>
       <div>
-        <button value="play">Запустить</button>
-        <button value="pause">Пауза</button>
-        <button value="-15">Назад на 15 с</button>
-        <button value="15">Вперёд на 15 с</button>
+        <button type="button" disabled value="play">Запустить</button>
+        <button type="button" disabled value="pause">Пауза</button>
+        <button type="button" disabled value="-15">Назад на 15 с</button>
+        <button type="button" disabled value="15">Вперёд на 15 с</button>
       </div>
-      <p role="status"></p>
+      <p role="status">Загрузка записи…</p>
     </section>
 
     <section>
@@ -70,7 +70,6 @@
     <p>Первый корпус НГТУ им. Р. Е. Алексеева, Нижний Новгород, ул. Минина, 24</p>
     <button id="locate">Рассчитать расстояние до корпуса</button>
     <p id="distance" role="status">Для расчёта разрешите браузеру определить ваше местоположение.</p>
-    <p><a href="lab6.zip" download>Скачать исходный код сайта (ZIP)</a></p>
   </footer>
 </body>
 </html>

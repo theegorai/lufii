@@ -101,31 +101,7 @@ locate.addEventListener("click", () => {
   }, { timeout: 12000, maximumAge: 60000 });
 });
 
-// 5. Одинаковые команды для видео и аудио
-document.querySelectorAll("video, audio").forEach((media) => {
-  const section = media.parentElement;
-  const status = section.querySelector("p");
-  section.querySelectorAll("button").forEach((button) => {
-    button.addEventListener("click", async () => {
-      status.textContent = "";
-      if (button.value === "play") {
-        try {
-          await media.play();
-        } catch {
-          status.textContent = "Не удалось запустить воспроизведение.";
-        }
-      } else if (button.value === "pause") {
-        media.pause();
-      } else if (Number.isFinite(media.duration)) {
-        const time = media.currentTime + Number(button.value);
-        media.currentTime = Math.max(0, Math.min(time, media.duration));
-      } else {
-        status.textContent = "Дождитесь загрузки файла и повторите попытку.";
-      }
-    });
-  });
-});
-
+// 5. Управление видео и аудио находится в player.js.
 // 6. Массив статей и поиск находятся в articles.js.
 
 // 7. Получение словаря с сервера
@@ -155,7 +131,7 @@ function loadTerms() {
   };
   request.onerror = request.ontimeout = () => {
     terms.textContent = location.protocol === "file:"
-      ? "Для GET-запроса откройте сайт через локальный сервер по инструкции из архива."
+      ? "Для GET-запроса откройте сайт через локальный сервер, например Live Server."
       : "Ошибка загрузки. Проверьте подключение и повторите запрос.";
   };
   request.onloadend = () => { reloadButton.disabled = false; };
