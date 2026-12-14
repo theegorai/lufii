@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная работа № 6</title>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Лабораторная работа № 6</h1>
+    <nav>
+      <a href="index.html">Главная</a> |
+      <a href="articles.html">Статьи</a> |
+      <a href="questions.html">Контрольные вопросы</a>
+    </nav>
+  </header>
+  <main>
+    <p>Применение API, DOM и сетевых запросов при разработке сайтов</p>
+
+    <section>
+      <h2>Контактная информация</h2>
+      <p id="greeting" hidden></p>
+      <form id="contact">
+        <p><label>Имя<br><input name="username" autocomplete="given-name" required maxlength="80" pattern=".*\S.*"></label></p>
+        <p><label>Электронная почта<br><input type="email" name="email" autocomplete="email"></label></p>
+        <p><label>Телефон<br><input type="tel" name="phone" autocomplete="tel"></label></p>
+        <p><label>Отзыв<br><textarea name="review" cols="32" rows="3" required></textarea></label></p>
+        <button type="submit">Отправить</button>
+      </form>
+      <p id="message" role="status"></p>
+      <button id="edit" hidden>Изменить отзыв</button>
+      <button id="clear" hidden>Удалить сохранённые данные</button>
+    </section>
+
+    <section>
+      <h2>Видео «Что такое DOM?»</h2>
+      <video src="dom.mp4" width="300" controls playsinline preload="auto" aria-label="Что такое DOM?"></video>
+      <div>
+        <button value="play">Запустить</button>
+        <button value="pause">Пауза</button>
+        <button value="-15">Назад на 15 с</button>
+        <button value="15">Вперёд на 15 с</button>
+      </div>
+      <p role="status"></p>
+    </section>
+
+    <section>
+      <h2>Аудио «Этюд»</h2>
+      <audio src="music.mp3" controls preload="auto" aria-label="Этюд"></audio>
+      <div>
+        <button value="play">Запустить</button>
+        <button value="pause">Пауза</button>
+        <button value="-15">Назад на 15 с</button>
+        <button value="15">Вперёд на 15 с</button>
+      </div>
+      <p role="status"></p>
+    </section>
+
+    <section>
+      <h2>Словарь веб-разработчика</h2>
+      <p>Данные загружаются из <a href="terms.json">terms.json</a> с помощью GET-запроса.</p>
+      <dl id="terms" aria-live="polite"></dl>
+      <button id="reload">Загрузить ещё раз</button>
+    </section>
+  </main>
+  <hr>
+  <footer>
+    <button id="time">Узнать текущее время</button>
+    <p>Первый корпус НГТУ им. Р. Е. Алексеева, Нижний Новгород, ул. Минина, 24</p>
+    <button id="locate">Рассчитать расстояние до корпуса</button>
+    <p id="distance" role="status">Для расчёта разрешите браузеру определить ваше местоположение.</p>
+    <p><a href="lab6.zip" download>Скачать исходный код сайта (ZIP)</a></p>
+  </footer>
+</body>
+</html>
