@@ -1,34 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>История киберспорта в России</title>
+    <link rel="icon" href="media/logo.svg">
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
-<body>
-    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html" aria-current="page">Главная</a><a href="history.html">История</a><a href="impact.html">Влияние</a><a href="git.html">Арена</a><a href="review.html">Отзыв</a></nav></div></header>
-    <main class="index">
-        <section class="hero"><div class="intro"><h1>История киберспорта <em>в России</em></h1><p>От приставок «Денди» и первых LAN-турниров до мировых арен и побед на The International.</p><a class="cta" href="history.html">Читать историю →</a></div><figure><img src="media/arena.webp" alt="Трибуны и освещённая сцена арены ARENA V6"><figcaption><a href="git.html">ARENA V6 · Смотреть пролёт ↗</a></figcaption></figure></section>
-        <section>
-            <h2>Разделы сайта</h2>
-            <div class="cards">
-                <div class="card"><h3>История</h3><p>Хронология: Денди, клубы и LAN, признание спортом, золотая эра Dota 2 и CS.</p><a href="history.html">Перейти</a></div>
-                <div class="card"><h3>Влияние на общество</h3><p>Профессии, образование, нейросети, риски. График на Canvas.</p><a href="impact.html">Перейти</a></div>
-                <div class="card"><h3>Проект арены</h3><p>Арена The International 2026, видео и репозиторий.</p><a href="git.html">Перейти</a></div>
-                <div class="card"><h3>Отзыв</h3><p>Оставьте мнение о сайте.</p><a href="review.html">Перейти</a></div>
+<body id="top">
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html">
+                <img src="media/logo.svg" alt="">Киберспорт<span>РФ</span>
+            </a>
+            <nav aria-label="Разделы сайта">
+                <a href="index.html" aria-current="page">Главная</a>
+                <a href="history.html">История</a>
+                <a href="impact.html">Влияние</a>
+                <a href="git.html">3D-арена</a>
+                <a href="review.html"><img src="media/chat.svg" alt=""> Отзыв</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <p class="label">1990-е — наши дни</p>
+                <h1>История киберспорта <span>в России</span></h1>
+                <p class="lead">От первых матчей в компьютерных клубах до побед российских команд на мировых турнирах.</p>
+                <div class="actions">
+                    <a class="button" href="history.html">Читать историю <span>→</span></a>
+                    <a class="button outline" href="git.html"><img src="media/play.svg" alt="">Смотреть арену</a>
+                </div>
             </div>
         </section>
-    <section><h2>От LAN-встреч до The International</h2><div class="photo-grid"><figure><img loading="lazy" src="media/lan.webp" alt="LAN-встреча, 2003"><figcaption>LAN-встреча, 2003<small><a href="https://commons.wikimedia.org/wiki/File:Lanparty.jpg">Gamekeeper6</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · WebP</small></figcaption></figure>
-<figure><img loading="lazy" src="media/seattle.webp" alt="Зрители и сцена The International 2014"><figcaption>Зрители и сцена The International 2014<small><a href="https://commons.wikimedia.org/wiki/File:The_International_2014.jpg">Jakob Wells</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · WebP</small></figcaption></figure>
-<figure><img loading="lazy" src="media/aegis.webp" alt="Aegis of Champions, трофей победителей"><figcaption>Aegis of Champions, трофей победителей<small><a href="https://commons.wikimedia.org/wiki/File:In_Valve_office_(12030311993).jpg">Sergey Galyonkin</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · WebP</small></figcaption></figure></div></section>
+
+        <section class="wrap block">
+            <div class="heading">
+                <h2>Ключевые события</h2>
+                <a href="history.html">Вся хронология →</a>
+            </div>
+            <div class="grid">
+                <a class="event" href="history.html#clubs">
+                    <img src="media/club.webp" alt="">
+                    <span>1990-е</span>
+                    <h3>Первые компьютерные клубы</h3>
+                </a>
+                <a class="event" href="history.html#sport">
+                    <img src="media/flag.webp" alt="">
+                    <span>2001</span>
+                    <h3>Признание киберспорта в России</h3>
+                </a>
+                <a class="event" href="history.html#spirit">
+                    <img src="media/victory.webp" alt="">
+                    <span>2021</span>
+                    <h3>Победа Team Spirit на The International</h3>
+                </a>
+            </div>
+            <p class="note">Обложка и иллюстрации событий созданы с помощью ИИ.</p>
+        </section>
+
+        <section class="wrap block">
+            <h2>Фотохроника</h2>
+            <div class="grid">
+                <figure>
+                    <img src="media/lan.webp" loading="lazy" alt="Ряды компьютеров на встрече игроков">
+                    <figcaption>LAN-встреча, 2003
+                        <small><a href="https://commons.wikimedia.org/wiki/File:Lanparty.jpg">Gamekeeper6</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · WebP</small>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="media/seattle.webp" loading="lazy" alt="Зрители и сцена в Сиэтле">
+                    <figcaption>The International, Сиэтл, 2014
+                        <small><a href="https://commons.wikimedia.org/wiki/File:The_International_2014.jpg">Jakob Wells</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · WebP</small>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="media/aegis.webp" loading="lazy" alt="Щит с именами чемпионов">
+                    <figcaption>Aegis of Champions, трофей победителей
+                        <small><a href="https://commons.wikimedia.org/wiki/File:In_Valve_office_(12030311993).jpg">Sergey Galyonkin</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · WebP</small>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
     </main>
+
     <footer>
-        <button type="button" id="timeBtn">Узнать текущее время</button>
-        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
-        <p> 2026 Сайт об истории киберспорта в России.</p>
-        <p class="byline">Работу выполнил <strong>Клещев Егор Васильевич</strong> · группа 26-ИСТ-1-2</p>
+        <div class="wrap">
+            <div class="tools">
+                <button id="timeBtn">Текущее время</button>
+                <button id="geoBtn">Расстояние до НГТУ</button>
+                <a class="back" href="#top">Наверх ↑</a>
+            </div>
+            <p id="info" role="status"></p>
+            <p>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</p>
+        </div>
     </footer>
 </body>
 </html>

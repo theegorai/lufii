@@ -1,33 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>3D-арена в Blender</title>
+    <link rel="icon" href="media/logo.svg">
     <link rel="stylesheet" href="style.css">
-    <title>Проект арены ARENA V6</title>
     <script src="script.js" defer></script>
+    <script src="git.js" defer></script>
 </head>
-<body>
-    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="history.html">История</a><a href="impact.html">Влияние</a><a href="git.html" aria-current="page">Арена</a><a href="review.html">Отзыв</a></nav></div></header>
-    <main class="git">
-        <section>
-            <h1>Арена The International</h1>
-            <p>Практическая часть курсовой — 3D-арена для главного турнира по Dota 2, созданная в Blender. Исходники и история изменений хранятся в Git.</p>
+<body id="top">
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html">
+                <img src="media/logo.svg" alt="">Киберспорт<span>РФ</span>
+            </a>
+            <nav aria-label="Разделы сайта">
+                <a href="index.html">Главная</a>
+                <a href="history.html">История</a>
+                <a href="impact.html">Влияние</a>
+                <a href="git.html" aria-current="page">3D-арена</a>
+                <a href="review.html"><img src="media/chat.svg" alt=""> Отзыв</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="wrap reading">
+            <h1>3D-арена</h1>
+            <p>Моя модель зала для турнира по Dota 2 в Blender. Камера пролетает над трибунами к сцене. Над игровыми местами висит медиакуб, чтобы зрители с любой стороны зала могли следить за матчем.</p>
             <video controls playsinline preload="metadata" poster="Arena_Poster.png" src="Arena_Flythrough.mp4" aria-label="Пролёт камеры над ареной"></video>
-        <div class="sound"><h2>Аудиозапись</h2><audio controls preload="metadata" src="media/arena.mp3" aria-label="Аудиозапись проекта"></audio></div></section>
-        <section>
-            <h2>Кабина Team Spirit</h2><img class="booth-shot" src="media/booth.webp" loading="lazy" alt="Стеклянная кабина команды на сцене ARENA V6"></section><section><h3> Репозиторий</h3>
-            <div class="cards"><div class="card" id="repoCard">Загрузка данных GitHub…</div></div>
-            <p><a id="repoLink" href="https://github.com/theegorai/lufii" target="_blank" rel="noopener">Открыть на GitHub</a></p>
-            <h3> Последние коммиты</h3>
-            <ul class="commits" id="commits"><li>Загрузка…</li></ul>
-        </section>
+            <div class="actions">
+                <a class="button" href="ARENA_V6_FLYTHROUGH.blend" download>Скачать сцену Blender ↓</a>
+                <a class="button outline" href="Arena_Flythrough.mp4" download>Скачать видео ↓</a>
+            </div>
+            <h2>Звук арены</h2>
+            <audio controls preload="metadata" src="media/arena.mp3" aria-label="Аудиозапись проекта"></audio>
+            <h2>Кабина игроков</h2>
+            <img class="booth" src="media/booth.webp" loading="lazy" alt="Стеклянная кабина команды на сцене">
+            <h2>Исходный код</h2>
+            <a href="https://github.com/theegorai/lufii">Открыть проект на GitHub →</a>
+            <p id="repoCard" role="status">Загружаем данные проекта…</p>
+            <h3>Последние изменения</h3>
+            <ul id="commits"></ul>
+        </div>
     </main>
+
     <footer>
-        <button type="button" id="timeBtn">Узнать текущее время</button>
-        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
-        <p> 2026 Сайт об истории киберспорта в России.</p>
-        <p class="byline">Работу выполнил <strong>Клещев Егор Васильевич</strong> · группа 26-ИСТ-1-2</p>
+        <div class="wrap">
+            <div class="tools">
+                <button id="timeBtn">Текущее время</button>
+                <button id="geoBtn">Расстояние до НГТУ</button>
+                <a class="back" href="#top">Наверх ↑</a>
+            </div>
+            <p id="info" role="status"></p>
+            <p>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</p>
+        </div>
     </footer>
 </body>
 </html>

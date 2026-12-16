@@ -1,38 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Влияние на общество</title>
+    <link rel="icon" href="media/logo.svg">
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+    <script src="impact.js" defer></script>
 </head>
-<body>
-    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="history.html">История</a><a href="impact.html" aria-current="page">Влияние</a><a href="git.html">Арена</a><a href="review.html">Отзыв</a></nav></div></header>
-    <main class="impact">
-        <section>
+<body id="top">
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html">
+                <img src="media/logo.svg" alt="">Киберспорт<span>РФ</span>
+            </a>
+            <nav aria-label="Разделы сайта">
+                <a href="index.html">Главная</a>
+                <a href="history.html">История</a>
+                <a href="impact.html" aria-current="page">Влияние</a>
+                <a href="git.html">3D-арена</a>
+                <a href="review.html"><img src="media/chat.svg" alt=""> Отзыв</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="wrap reading">
             <h1>Влияние на общество</h1>
-            <div class="cards">
-                <div class="card"><h3>Новые профессии</h3><p>Игроки, тренеры, аналитики, комментаторы, организаторы турниров, стримеры.</p></div>
-                <div class="card"><h3>Образование и спорт</h3><p>Киберспорт признан видом спорта, появились федерации, студенческие лиги и секции в вузах.</p></div>
-                <div class="card"><h3>Культура и досуг</h3><p>Арены, трансляции, фан-сообщества, мемориалы и мурал-арт.</p></div>
-                <div class="card"><h3>Риски</h3><p>Игровая зависимость, нагрузка на здоровье, стереотипы.</p></div>
+            <h2>Кто работает на турнире</h2>
+            <p>Во время трансляции один специалист выбирает, за каким игроком следит камера. Его называют наблюдателем, или обсервером. Комментатор объясняет, почему команда отступила, а режиссёр эфира решает, когда показать повтор. Их совместная работа помогает зрителю разобраться в матче, даже если он впервые видит игру.</p>
+            <figure>
+                <img src="media/seattle.webp" loading="lazy" alt="Зрители и сцена в Сиэтле">
+                <figcaption>The International, Сиэтл, 2014
+                    <small><a href="https://commons.wikimedia.org/wiki/File:The_International_2014.jpg">Jakob Wells</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · WebP</small>
+                </figcaption>
+            </figure>
+            <h2>От университетской команды до лиги</h2>
+            <p>Студенты могут представлять свой вуз во Всероссийской киберспортивной студенческой лиге. Подготовка к отбору начинается с простых вещей. Нужно собрать состав, распределить роли и согласовать расписание тренировок с занятиями. После игры команда смотрит повтор и обсуждает, какие решения стоило принять иначе.</p>
+            <h2>Сколько разыгрывали на The International</h2>
+            <p>С 2013 года часть дохода от продаж внутриигровых предметов и пропусков Valve направляла в призовой фонд. Так болельщики могли повлиять на сумму награды. На графике показан общий фонд турнира в миллионах долларов до победы Team Spirit включительно. В 2020 году турнир отложили.</p>
+            <div class="chart">
+                <canvas id="chart" width="720" height="270" role="img" aria-label="Призовой фонд The International вырос с 1,6 миллиона долларов в 2011 году до 40 миллионов в 2021 году"></canvas>
             </div>
-        </section>
-        <section>
-            <h3> Нейросети и киберспорт</h3>
-            <p>ИИ анализирует матчи, помогает тренерам, находит читеров и подсказывает тактику. В 2019 году система OpenAI Five обыграла профессиональную команду OG в Dota 2, показав, что игры — полигон для обучения искусственного интеллекта.</p>
-        </section>
-        <section>
-            <h3> Рост призового фонда The International, млн $</h3>
-            <canvas class="chart" id="chart" width="900" height="380">Ваш браузер не поддерживает Canvas.</canvas>
-        </section>
+            <p class="source">Данные округлены · <a href="https://liquipedia.net/dota2/The_International">Список турниров и призовые фонды</a></p>
+            <h2>Чему игры научили нейросети</h2>
+            <p>В 2019 году система <a href="https://openai.com/index/openai-five-defeats-dota-2-world-champions/">OpenAI Five</a> обыграла чемпионов мира OG в Dota 2. Набор героев в матче был ограничен. Интерес для исследователей представляло то, как пять программ учились согласовывать действия, когда часть карты скрыта от команды.</p>
+            <h2>Тренировки и отдых</h2>
+            <p>На занятиях легко потерять счёт времени. Если игра регулярно вытесняет сон, учёбу и общение, стоит пересмотреть расписание. Тренировку можно разделить на несколько коротких матчей с перерывами, а разбор записи перенести на следующий день.</p>
+        </div>
     </main>
+
     <footer>
-        <button type="button" id="timeBtn">Узнать текущее время</button>
-        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
-        <p> 2026 Сайт об истории киберспорта в России.</p>
-        <p class="byline">Работу выполнил <strong>Клещев Егор Васильевич</strong> · группа 26-ИСТ-1-2</p>
+        <div class="wrap">
+            <div class="tools">
+                <button id="timeBtn">Текущее время</button>
+                <button id="geoBtn">Расстояние до НГТУ</button>
+                <a class="back" href="#top">Наверх ↑</a>
+            </div>
+            <p id="info" role="status"></p>
+            <p>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</p>
+        </div>
     </footer>
 </body>
 </html>

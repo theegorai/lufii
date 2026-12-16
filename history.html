@@ -1,27 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>История российского киберспорта</title>
+    <link rel="icon" href="media/logo.svg">
     <link rel="stylesheet" href="style.css">
-    <title>История</title>
     <script src="script.js" defer></script>
+    <script src="history.js" defer></script>
 </head>
-<body>
-    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="history.html" aria-current="page">История</a><a href="impact.html">Влияние</a><a href="git.html">Арена</a><a href="review.html">Отзыв</a></nav></div></header>
-    <main class="history">
-        <section>
-            <h1>Хронология киберспорта</h1>
-            <h3> Хронология российского киберспорта</h3>
-            <input class="search" id="filter" type="search" aria-label="Поиск по заголовку" placeholder="Фильтр статей по заголовку…">
-            <div id="articles" class="cards"></div>
-        </section>
+<body id="top">
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html">
+                <img src="media/logo.svg" alt="">Киберспорт<span>РФ</span>
+            </a>
+            <nav aria-label="Разделы сайта">
+                <a href="index.html">Главная</a>
+                <a href="history.html" aria-current="page">История</a>
+                <a href="impact.html">Влияние</a>
+                <a href="git.html">3D-арена</a>
+                <a href="review.html"><img src="media/chat.svg" alt=""> Отзыв</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="wrap reading">
+            <h1>История киберспорта</h1>
+            <label for="filter">Поиск по году, заголовку или тексту</label>
+            <input id="filter" type="search" placeholder="Например, 2002 или Team Spirit">
+            <p id="empty" role="status" hidden>Ничего не найдено. Попробуйте другой запрос.</p>
+
+            <article id="clubs">
+                <p class="label">1990-е</p>
+                <h2>Первые компьютерные клубы</h2>
+                <p>В начале девяностых многим российским школьникам для соревнования хватало телевизора и двух геймпадов от «Денди». Победитель оставался у экрана, проигравший передавал геймпад следующему. В компьютерном клубе за одним матчем могли собраться уже две полные команды.</p>
+                <figure>
+                    <img src="media/club.webp" width="800" height="450" loading="lazy" alt="Компьютерный клуб конца девяностых">
+                    <figcaption class="note">Иллюстрация создана с помощью ИИ</figcaption>
+                </figure>
+                <p>Главное преимущество клуба заключалось в локальной сети (LAN). Компьютеры соединяли кабелем, поэтому игроки могли встретиться на одной карте даже без доступа в интернет. В Quake проводили дуэли, а с появлением Counter-Strike в 1999 году всё больше внимания стали уделять командной игре.</p>
+                <p>На турнир нужно было заранее собрать состав, договориться о картах и найти время для совместной тренировки. Клуб давал игрокам и постоянных соперников, и место для таких встреч. Название одного из петербургских клубов вскоре появилось в международной таблице результатов.</p>
+                <p class="source">Об играх · <a href="https://store.steampowered.com/app/2310/Quake/">Quake</a> · <a href="https://ru.wikipedia.org/wiki/Counter-Strike">История Counter-Strike</a></p>
+            </article>
+
+            <article id="sport">
+                <p class="label">2001</p>
+                <h2>Признание киберспорта в России</h2>
+                <p>В 2000 году появилась Федерация компьютерного спорта России. Уже 25 июля 2001 года Госкомспорт России издал приказ № 449 о признании компьютерного спорта. Именно отсюда в российской истории киберспорта берётся дата первого официального признания.</p>
+                <figure>
+                    <img src="media/flag.webp" width="800" height="450" loading="lazy" alt="Болельщики с флагом России">
+                    <figcaption class="note">Иллюстрация создана с помощью ИИ</figcaption>
+                </figure>
+                <p>Почему тогда в новостях о признании часто встречается 2016 год? В 2006 году компьютерный спорт исключили из Всероссийского реестра видов спорта. Турниры в клубах и выступления российских игроков за рубежом при этом продолжались.</p>
+                <p>Через десять лет Минспорт вернул компьютерный спорт в реестр. Для организаторов официальных соревнований важны общие правила. Например, в них можно заранее оговорить, когда судья вправе остановить матч из-за технической неполадки.</p>
+                <p class="source">Документы · Приказ Госкомспорта России от 25.07.2001 № 449 и приказ Минспорта России от 29.04.2016 № 470. <a href="https://resf.ru/">Федерация компьютерного спорта России</a></p>
+            </article>
+
+            <article id="m19">
+                <p class="label">2002</p>
+                <h2>Как петербургская M19 выиграла World Cyber Games</h2>
+                <p>Петербургская команда M19 носила имя компьютерного клуба, в котором тренировались её игроки. Осенью 2002 года эта пятёрка по Counter-Strike представляла Россию на World Cyber Games в южнокорейском Тэджоне.</p>
+                <p>В те годы у World Cyber Games была особая система отбора. Сначала игроки соревновались внутри своей страны, затем победители ехали на общий финал. В одном городе встречались представители разных игр, а медали шли в зачёт стран.</p>
+                <p>В Тэджоне M19 завоевала золотую медаль в дисциплине Counter-Strike. В таблице медалей эту победу записали на счёт России, а в протоколе турнира осталось короткое название петербургского клуба.</p>
+                <p class="source">Результаты · <a href="https://liquipedia.net/counterstrike/World_Cyber_Games/2002">World Cyber Games 2002, Counter-Strike</a></p>
+            </article>
+
+            <article id="gambit">
+                <p class="label">2017</p>
+                <h2>Gambit и решающая карта в Кракове</h2>
+                <p>В июле 2017 года Gambit вышла в финал PGL Major Kraków по Counter-Strike: Global Offensive. Мейджоры — серия крупнейших турниров при поддержке разработчика игры, компании Valve. В отличие от World Cyber Games, здесь выступали клубные составы из разных стран.</p>
+                <p>За Gambit играли россиянин Михаил «Dosia» Столяров, трое игроков из Казахстана и капитан из Украины Даниил «Zeus» Тесленко. В финале против бразильской Immortals команда уступила на первой карте Cobblestone, сравняла счёт на Train и выиграла решающую Inferno.</p>
+                <p>Этот состав хорошо объясняет, почему в истории российского киберспорта часто говорят обо всём регионе СНГ. Игроки из разных стран тренировались вместе, общались по-русски и выступали под одним клубным названием.</p>
+                <p class="source">Составы и счёт · <a href="https://www.hltv.org/events/2720/pgl-major-krakow-2017">HLTV, PGL Major Krakow 2017</a></p>
+            </article>
+
+            <article id="spirit">
+                <p class="label">2021</p>
+                <h2>Победа Team Spirit на The International</h2>
+                <p>17 октября 2021 года на стадионе в Бухаресте решалась судьба десятого The International по Dota 2. Зрителей на трибунах не было из-за пандемии. За игрой Team Spirit против китайской PSG.LGD болельщики следили в прямом эфире.</p>
+                <figure>
+                    <img src="media/victory.webp" width="800" height="450" loading="lazy" alt="Команда поднимает трофей над сценой">
+                    <figcaption class="note">Иллюстрация создана с помощью ИИ</figcaption>
+                </figure>
+                <p>После поражения от Invictus Gaming в начале плей-офф Team Spirit попала в нижнюю сетку. Любой следующий проигранный матч означал вылет. На пути к финалу команда обыграла в том числе действующих чемпионов OG и российскую Virtus.pro.</p>
+                <p>В финале Team Spirit повела 2:0, но PSG.LGD выиграла две карты подряд. На пятой карте команда из трёх россиян и двух украинцев взяла верх и завершила серию со счётом 3:2. В 2023 году в Сиэтле Team Spirit снова завоевала чемпионский щит, уже с другим игроком на центральной линии.</p>
+                <p class="source">Турнирные сетки · <a href="https://liquipedia.net/dota2/The_International/2021">The International 2021</a> · <a href="https://liquipedia.net/dota2/The_International/2023">The International 2023</a></p>
+            </article>
+            <a class="button" href="impact.html">Как киберспорт влияет на общество →</a>
+        </div>
     </main>
+
     <footer>
-        <button type="button" id="timeBtn">Узнать текущее время</button>
-        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
-        <p> 2026 Сайт об истории киберспорта в России.</p>
-        <p class="byline">Работу выполнил <strong>Клещев Егор Васильевич</strong> · группа 26-ИСТ-1-2</p>
+        <div class="wrap">
+            <div class="tools">
+                <button id="timeBtn">Текущее время</button>
+                <button id="geoBtn">Расстояние до НГТУ</button>
+                <a class="back" href="#top">Наверх ↑</a>
+            </div>
+            <p id="info" role="status"></p>
+            <p>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</p>
+        </div>
     </footer>
 </body>
 </html>

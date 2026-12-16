@@ -1,36 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Отзыв о сайте</title>
+    <link rel="icon" href="media/logo.svg">
     <link rel="stylesheet" href="style.css">
-    <title>Отзыв</title>
     <script src="script.js" defer></script>
+    <script src="review.js" defer></script>
 </head>
-<body>
-    <header><div class="bar"><a class="brand" href="index.html"><i aria-hidden="true">▰</i> Киберспорт<span> / Россия</span></a><nav aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="history.html">История</a><a href="impact.html">Влияние</a><a href="git.html">Арена</a><a href="review.html" aria-current="page">Отзыв</a></nav></div></header>
-    <main class="review">
-        <section>
+<body id="top">
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html">
+                <img src="media/logo.svg" alt="">Киберспорт<span>РФ</span>
+            </a>
+            <nav aria-label="Разделы сайта">
+                <a href="index.html">Главная</a>
+                <a href="history.html">История</a>
+                <a href="impact.html">Влияние</a>
+                <a href="git.html">3D-арена</a>
+                <a href="review.html" aria-current="page"><img src="media/chat.svg" alt=""> Отзыв</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="wrap reading">
             <h1>Отзыв о сайте</h1>
-            <p class="greet" id="greeting" hidden></p>
-            <h3> Контактная информация</h3>
-            <form id="reviewForm" class="feedback">
+            <p>Какое событие запомнилось больше всего? О чём хочется узнать подробнее?</p>
+            <p id="greeting"></p>
+            <form id="reviewForm">
                 <label for="name">Имя</label>
-                <input type="text" id="name" name="name" required placeholder="Введите ваше имя">
-                <label for="email">Почта:</label>
-                <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                <input id="name" name="name" autocomplete="given-name" required maxlength="80">
+                <label for="email">Почта</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
                 <label for="review">Отзыв</label>
-                <textarea id="review" name="review" rows="5" required placeholder="Напишите свой отзыв"></textarea>
-                <button type="submit">Сохранить отзыв</button>
+                <textarea id="review" name="review" rows="5" required></textarea>
+                <p class="note">Данные сохранятся только в этом браузере. Автор сайта их не получит.</p>
+                <div class="actions">
+                    <button class="button">Сохранить отзыв</button>
+                    <button type="button" id="remove" hidden>Удалить отзыв</button>
+                </div>
             </form>
-            <div id="success" class="ok" hidden>Спасибо! Отзыв сохранён в этом браузере.</div>
-        </section>
+            <p id="success" role="status"></p>
+        </div>
     </main>
+
     <footer>
-        <button type="button" id="timeBtn">Узнать текущее время</button>
-        <button id="geoBtn" type="button">Расстояние до НГТУ</button><span id="geoInfo" role="status"></span>
-        <p> 2026 Сайт об истории киберспорта в России.</p>
-        <p class="byline">Работу выполнил <strong>Клещев Егор Васильевич</strong> · группа 26-ИСТ-1-2</p>
+        <div class="wrap">
+            <div class="tools">
+                <button id="timeBtn">Текущее время</button>
+                <button id="geoBtn">Расстояние до НГТУ</button>
+                <a class="back" href="#top">Наверх ↑</a>
+            </div>
+            <p id="info" role="status"></p>
+            <p>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</p>
+        </div>
     </footer>
 </body>
 </html>
