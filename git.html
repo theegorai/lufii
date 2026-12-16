@@ -7,7 +7,6 @@
     <link rel="icon" href="media/logo.svg">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-    <script src="git.js" defer></script>
 </head>
 <body id="top">
     <header>
@@ -29,20 +28,22 @@
         <div class="wrap reading">
             <h1>3D-арена</h1>
             <p>Моя модель зала для турнира по Dota 2 в Blender. Камера пролетает над трибунами к сцене. Над игровыми местами висит медиакуб, чтобы зрители с любой стороны зала могли следить за матчем.</p>
-            <video controls playsinline preload="metadata" poster="Arena_Poster.png" src="Arena_Flythrough.mp4" aria-label="Пролёт камеры над ареной"></video>
+            <video controls playsinline preload="metadata"
+                   poster="Arena_Poster.png"
+                   src="Arena_Flythrough.mp4"
+                   aria-label="Пролёт камеры над ареной"></video>
             <div class="actions">
-                <a class="button" href="ARENA_V6_FLYTHROUGH.blend" download>Скачать сцену Blender ↓</a>
+                <a class="button" href="ARENA_V6_FLYTHROUGH.blend" download>
+                    Скачать сцену Blender ↓
+                </a>
                 <a class="button outline" href="Arena_Flythrough.mp4" download>Скачать видео ↓</a>
             </div>
             <h2>Звук арены</h2>
-            <audio controls preload="metadata" src="media/arena.mp3" aria-label="Аудиозапись проекта"></audio>
+            <audio controls preload="metadata"
+                   src="media/arena.mp3"
+                   aria-label="Аудиозапись проекта"></audio>
             <h2>Кабина игроков</h2>
             <img class="booth" src="media/booth.webp" loading="lazy" alt="Стеклянная кабина команды на сцене">
-            <h2>Исходный код</h2>
-            <a href="https://github.com/theegorai/lufii">Открыть проект на GitHub →</a>
-            <p id="repoCard" role="status">Загружаем данные проекта…</p>
-            <h3>Последние изменения</h3>
-            <ul id="commits"></ul>
         </div>
     </main>
 

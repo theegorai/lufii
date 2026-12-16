@@ -254,7 +254,6 @@ article .label { color: #89b1ff; }
 .chart { overflow-x: auto; }
 canvas { width: 100%; min-width: 590px; }
 video, audio, .booth { display: block; width: 100%; border-radius: 10px; }
-#commits, #repoCard { overflow-wrap: anywhere; }
 label { display: block; margin-top: 18px; }
 input, textarea {
     display: block;
