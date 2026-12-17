@@ -1,47 +1,41 @@
-// GitHub REST API отдаёт справочники проекта OpenDota в формате JSON.
+// Оба справочника OpenDota запрашиваем одинаково.
 const api = "https://api.github.com/repos/odota/dotaconstants/contents/build/";
 const reloadButton = document.getElementById("reload");
-
 let pending = 0;
 
-function loadData(file, fieldId, getText) {
-    pending++;
-    const field = document.getElementById(fieldId);
+function loadData(name) {
+    const field = document.getElementById(name);
     field.textContent = "загрузка…";
+    pending++;
 
     const request = new XMLHttpRequest();
-    request.open("GET", api + file);
+    request.open("GET", api + name + ".json");
     request.setRequestHeader("Accept", "application/vnd.github.raw+json");
     request.responseType = "json";
     request.timeout = 10000;
 
-    // loadend срабатывает и при успехе, и при ошибке сети.
     request.onloadend = function () {
+        const data = request.response;
+        if (request.status !== 200 || !data) {
+            field.textContent = "не удалось загрузить";
+        } else if (name === "heroes") {
+            field.textContent = Object.keys(data).length;
+        } else {
+            const lastPatch = data[data.length - 1];
+            field.textContent = lastPatch ? lastPatch.name : "нет данных";
+        }
+
+        // Разрешаем обновить данные, когда оба запроса завершились.
         pending--;
         if (pending === 0) reloadButton.disabled = false;
-
-        if (request.status === 200 && request.response) {
-            field.textContent = getText(request.response) || "нет данных";
-        } else {
-            field.textContent = "не удалось загрузить";
-        }
     };
     request.send();
 }
 
 function loadDota() {
     reloadButton.disabled = true;
-    // Запрос 1. У каждого героя свой номер. Считаем эти номера.
-    loadData("heroes.json", "heroes", function (heroes) {
-        return Object.keys(heroes).length;
-    });
-
-    // Запрос 2. В конце списка находится последняя крупная версия.
-    loadData("patch.json", "patch", function (patches) {
-        if (patches.length > 0) {
-            return patches[patches.length - 1].name;
-        }
-    });
+    loadData("heroes");
+    loadData("patch");
 }
 
 reloadButton.onclick = loadDota;

@@ -24,36 +24,34 @@
         </div>
     </header>
 
-    <main>
-        <div class="wrap reading">
-            <h1>3D-арена</h1>
-            <p>Моя модель зала для турнира по Dota 2 в Blender. Камера пролетает над трибунами к сцене. Над игровыми местами висит медиакуб, чтобы зрители с любой стороны зала могли следить за матчем.</p>
-            <video controls playsinline preload="metadata"
-                   poster="Arena_Poster.png"
-                   src="Arena_Flythrough.mp4"
-                   aria-label="Пролёт камеры над ареной"></video>
-            <div class="actions">
-                <a class="button" href="ARENA_V6_FLYTHROUGH.blend" download>
-                    Скачать сцену Blender ↓
-                </a>
-                <a class="button outline" href="Arena_Flythrough.mp4" download>Скачать видео ↓</a>
-            </div>
-            <h2>Звук арены</h2>
-            <audio controls preload="metadata"
-                   src="media/arena.mp3"
-                   aria-label="Аудиозапись проекта"></audio>
-            <h2>Кабина игроков</h2>
-            <img class="booth" src="media/booth.webp" loading="lazy" alt="Стеклянная кабина команды на сцене">
-            <section id="dota">
-                <h2>Dota 2 в цифрах</h2>
-                <p>Перед матчем команды по очереди выбирают и запрещают героев. После крупных обновлений баланс игры меняется, и командам приходится пересматривать тактику.</p>
-                <div aria-live="polite">
-                    <p>Героев в справочнике OpenDota — <strong id="heroes">загрузка…</strong></p>
-                    <p>Последняя крупная версия в справочнике — <strong id="patch">загрузка…</strong></p>
-                </div>
-                <button type="button" id="reload">Обновить данные</button>
-            </section>
+    <main class="wrap reading">
+        <h1>3D-арена</h1>
+        <p>Моя модель зала для турнира по Dota 2 в Blender. Камера пролетает над трибунами к сцене. Над игровыми местами висит медиакуб, чтобы зрители с любой стороны зала могли следить за матчем.</p>
+        <video controls playsinline preload="metadata"
+               poster="Arena_Poster.png"
+               src="Arena_Flythrough.mp4"
+               aria-label="Пролёт камеры над ареной"></video>
+        <div class="actions">
+            <a class="button" href="ARENA_V6_FLYTHROUGH.blend" download>
+                Скачать сцену Blender ↓
+            </a>
+            <a class="button outline" href="Arena_Flythrough.mp4" download>Скачать видео ↓</a>
         </div>
+        <h2>Звук арены</h2>
+        <audio controls preload="metadata"
+               src="media/arena.mp3"
+               aria-label="Аудиозапись проекта"></audio>
+        <h2>Кабина игроков</h2>
+        <img class="booth" src="media/booth.webp" loading="lazy" alt="Стеклянная кабина команды на сцене">
+        <section id="dota">
+            <h2>Dota 2 в цифрах</h2>
+            <p>Перед матчем команды по очереди выбирают и запрещают героев. После крупных обновлений баланс игры меняется, и командам приходится пересматривать тактику.</p>
+            <div aria-live="polite">
+                <p>Героев в справочнике OpenDota — <strong id="heroes">загрузка…</strong></p>
+                <p>Последняя крупная версия в справочнике — <strong id="patch">загрузка…</strong></p>
+            </div>
+            <button type="button" id="reload">Обновить данные</button>
+        </section>
     </main>
 
     <footer>
