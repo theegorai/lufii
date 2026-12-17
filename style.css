@@ -40,13 +40,13 @@ small { display: block; }
 
 /* Шапка и меню */
 header { border-bottom: 1px solid #29334b; }
-.bar, nav, .brand, .actions, .heading, footer .wrap {
+.bar, nav, .brand, .actions, .heading {
     display: flex;
     align-items: center;
     gap: 16px;
 }
 .bar { min-height: 76px; }
-header a, .button, .event, .back {
+header a, .button, .event {
     color: white;
     text-decoration: none;
 }
@@ -67,7 +67,7 @@ nav img { width: 18px; vertical-align: middle; }
 .hero h1 span { display: block; color: #548aff; }
 .label { text-transform: uppercase; letter-spacing: 2px; font-weight: bold; }
 .lead { font-size: 19px; max-width: 490px; }
-.actions, footer .wrap { flex-wrap: wrap; }
+.actions { flex-wrap: wrap; }
 .actions { margin-top: 24px; }
 button, .button {
     background: #315fd5;
@@ -149,7 +149,16 @@ input, textarea {
 span.error { display: block; color: #ffb1ad; font-size: 16px; }
 input.error, textarea.error { border-color: #ff8989; }
 footer { border-top: 1px solid #29334b; padding: 24px 0; }
-.back { margin-left: auto; white-space: nowrap; font-size: 17px; font-weight: bold; }
+footer .wrap { padding-right: 115px; }
+.back {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 1;
+    padding: 11px 16px;
+    font-weight: bold;
+    box-shadow: 0 2px 10px #0006;
+}
 
 /* Планшет */
 @media (max-width: 900px) {
@@ -180,6 +189,9 @@ footer { border-top: 1px solid #29334b; padding: 24px 0; }
     .actions { gap: 8px; }
     .actions > * { width: 100%; text-align: center; }
     .reading { padding: 28px 0; font-size: 17px; }
+    footer .wrap { padding-right: 64px; }
+    .back { width: 46px; padding: 4px 0; text-align: center; font-size: 24px; }
+    .back span { display: none; }
 }
 
 #dota strong { color: #82acff; }
