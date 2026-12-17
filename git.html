@@ -6,7 +6,7 @@
     <title>3D-арена в Blender</title>
     <link rel="icon" href="media/logo.svg">
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <script src="arena.js" defer></script>
 </head>
 <body id="top">
     <header>
@@ -44,18 +44,22 @@
                    aria-label="Аудиозапись проекта"></audio>
             <h2>Кабина игроков</h2>
             <img class="booth" src="media/booth.webp" loading="lazy" alt="Стеклянная кабина команды на сцене">
+            <section id="dota">
+                <h2>Dota 2 в цифрах</h2>
+                <p>Перед матчем команды по очереди выбирают и запрещают героев. После крупных обновлений баланс игры меняется, и командам приходится пересматривать тактику.</p>
+                <div aria-live="polite">
+                    <p>Героев в справочнике OpenDota — <strong id="heroes">загрузка…</strong></p>
+                    <p>Последняя крупная версия в справочнике — <strong id="patch">загрузка…</strong></p>
+                </div>
+                <button type="button" id="reload">Обновить данные</button>
+            </section>
         </div>
     </main>
 
     <footer>
         <div class="wrap">
-            <div class="tools">
-                <button id="timeBtn">Текущее время</button>
-                <button id="geoBtn">Расстояние до НГТУ</button>
-                <a class="back" href="#top">Наверх ↑</a>
-            </div>
-            <p id="info" role="status"></p>
-            <p>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</p>
+            <span>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</span>
+            <a class="back" href="#top">Наверх ↑</a>
         </div>
     </footer>
 </body>

@@ -6,7 +6,8 @@
     <title>Отзыв о сайте</title>
     <link rel="icon" href="media/logo.svg">
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <script src="libs/jquery-3.7.1.min.js" defer></script>
+    <script src="libs/jquery.validate-1.19.5.min.js" defer></script>
     <script src="review.js" defer></script>
 </head>
 <body id="top">
@@ -29,7 +30,6 @@
         <div class="wrap reading">
             <h1>Отзыв о сайте</h1>
             <p>Какое событие запомнилось больше всего? О чём хочется узнать подробнее?</p>
-            <p id="greeting"></p>
             <form id="reviewForm">
                 <label for="name">Имя</label>
                 <input id="name" name="name" autocomplete="given-name" required maxlength="80">
@@ -39,7 +39,7 @@
                 <textarea id="review" name="review" rows="5" required></textarea>
                 <p class="note">Данные сохранятся только в этом браузере. Автор сайта их не получит.</p>
                 <div class="actions">
-                    <button class="button">Сохранить отзыв</button>
+                    <button type="submit" class="button">Сохранить отзыв</button>
                     <button type="button" id="remove" hidden>Удалить отзыв</button>
                 </div>
             </form>
@@ -49,13 +49,8 @@
 
     <footer>
         <div class="wrap">
-            <div class="tools">
-                <button id="timeBtn">Текущее время</button>
-                <button id="geoBtn">Расстояние до НГТУ</button>
-                <a class="back" href="#top">Наверх ↑</a>
-            </div>
-            <p id="info" role="status"></p>
-            <p>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</p>
+            <span>Клещев Егор Васильевич · 26-ИСТ-1-2 · НГТУ · 2026</span>
+            <a class="back" href="#top">Наверх ↑</a>
         </div>
     </footer>
 </body>

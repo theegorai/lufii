@@ -1,19 +1,17 @@
-// Статьи уже есть в HTML. При поиске мы только скрываем лишние.
+// Проверяем текст каждой статьи, когда меняется запрос.
 const search = document.getElementById("filter");
 const articles = document.querySelectorAll("article");
 const empty = document.getElementById("empty");
 
 search.oninput = function () {
     const query = search.value.trim().toLowerCase();
-    let found = 0;
+    let found = false;
 
     for (const article of articles) {
-        const text = article.textContent.toLowerCase();
-        article.hidden = !text.includes(query);
-        if (!article.hidden) {
-            found++;
-        }
+        const matches = article.textContent.toLowerCase().includes(query);
+        article.hidden = !matches;
+        if (matches) found = true;
     }
 
-    empty.hidden = found > 0;
+    empty.hidden = found;
 };

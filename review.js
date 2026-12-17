@@ -1,56 +1,60 @@
-const form = document.getElementById("reviewForm");
-const username = document.getElementById("name");
-const email = document.getElementById("email");
-const review = document.getElementById("review");
-const greeting = document.getElementById("greeting");
-const message = document.getElementById("success");
-const removeButton = document.getElementById("remove");
+const form = $("#reviewForm");
+const message = $("#success");
+const removeButton = $("#remove");
 
-// Браузер хранит строки. JSON.parse превращает строку обратно в объект.
+// При открытии страницы заполняем поля из памяти браузера.
 try {
     const saved = JSON.parse(localStorage.getItem("review"));
     if (saved) {
-        username.value = saved.name;
-        email.value = saved.email;
-        review.value = saved.review;
-        greeting.textContent = "Добрый день, " + saved.name + "!";
-        removeButton.hidden = false;
+        $("#name").val(saved.name);
+        $("#email").val(saved.email);
+        $("#review").val(saved.review);
+        removeButton.prop("hidden", false);
     }
 } catch {
-    message.textContent = "Не удалось прочитать сохранённый отзыв.";
+    message.text("Не удалось прочитать отзыв.");
 }
 
-form.onsubmit = function (event) {
-    event.preventDefault(); // не перезагружаем страницу
-    const data = {
-        name: username.value.trim(),
-        email: email.value.trim(),
-        review: review.value.trim()
-    };
-
-    if (!data.name || !data.review) {
-        message.textContent = "Введите имя и отзыв, а не только пробелы.";
-        return;
+// Проверку обязательных полей и почты выполняет jQuery Validation.
+const validator = form.validate({
+    errorElement: "span",
+    normalizer: function (value) {
+        return value.trim();
+    },
+    messages: {
+        name: "Введите имя.",
+        email: "Укажите корректный адрес почты.",
+        review: "Напишите отзыв."
+    },
+    submitHandler: function () {
+        const data = {
+            name: $("#name").val().trim(),
+            email: $("#email").val().trim(),
+            review: $("#review").val().trim()
+        };
+        try {
+            localStorage.setItem("review", JSON.stringify(data));
+            message.text("Спасибо, " + data.name + "! Отзыв сохранён в этом браузере.");
+            removeButton.prop("hidden", false);
+        } catch {
+            message.text("Браузер не разрешил сохранить отзыв.");
+        }
+        return false;
     }
+});
 
-    try {
-        localStorage.setItem("review", JSON.stringify(data));
-        greeting.textContent = "";
-        message.textContent = "Спасибо, " + data.name + "! Отзыв сохранён в этом браузере.";
-        removeButton.hidden = false;
-    } catch {
-        message.textContent = "Браузер не разрешил сохранить отзыв.";
-    }
-};
+form.on("input", function () {
+    message.text("");
+});
 
-removeButton.onclick = function () {
+removeButton.on("click", function () {
     try {
         localStorage.removeItem("review");
-        form.reset();
-        greeting.textContent = "";
-        message.textContent = "Отзыв удалён.";
-        removeButton.hidden = true;
+        form[0].reset();
+        validator.resetForm();
+        removeButton.prop("hidden", true);
+        message.text("Отзыв удалён.");
     } catch {
-        message.textContent = "Не удалось удалить отзыв.";
+        message.text("Не удалось удалить отзыв.");
     }
-};
+});
